@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://taxlabornews.co.kr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-9.jpg</image:loc>
+      <image:title>산재 사망 9.9% 줄었지만…일하다 병든 사람 27.7% 늘었다</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://taxlabornews.co.kr/images/tax-8.jpg</image:loc>
       <image:title>반차 쓰면 30분 더 있으라던 규정…10일부터 바로 퇴근</image:title>
