@@ -9,4 +9,4 @@ Allow: /
 
 Sitemap: https://taxlabornews.co.kr/sitemap.xml
 
-#DaumWebMasterTool:0f11f31854c3feb956624a516761165ecf4cc7cb5c0a0c05f7a0bfa6d631f573
+#DaumWebMasterTool:0f11f31854c3feb956624a516761165ecf4cc7cb5c0a0c05f7a0bfa6d631f573:uEwY9d4V/BGPkzpGIDivrQ==
