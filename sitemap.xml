@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://taxlabornews.co.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-8.jpg</image:loc>
+      <image:title>반차 쓰면 30분 더 있으라던 규정…10일부터 바로 퇴근</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://taxlabornews.co.kr/images/tax-7.jpg</image:loc>
       <image:title>성실납세 기본, 투명회계 원칙…칠갑농산, 인천국세청장 표창</image:title>
