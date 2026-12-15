@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-15.jpg</image:loc>
+      <image:title>실거주 1주택 종부세 공제 14억…공정시장가액 하한은 70%로</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-14.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
