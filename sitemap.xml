@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-16.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-16.jpg</image:loc>
+      <image:title>최저임금 1만700원·국민연금 10%…새해 인건비 이렇게 바뀐다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-15.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
