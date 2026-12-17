@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-20.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-20.jpg</image:loc>
+      <image:title>&apos;노란봉투법&apos; 첫해 원하청 교섭 요구 467곳…타결은 17곳</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-19.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
