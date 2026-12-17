@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-22.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-22.jpg</image:loc>
+      <image:title>구직촉진수당 월 65만 원으로…울산 남구 고용위기 1년 연장</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-21.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
