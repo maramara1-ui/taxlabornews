@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-24.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-24.jpg</image:loc>
+      <image:title>직장인 70.8% &quot;주 5시간 덜 일하기보다 월급 10% 인상&quot;…KDI 조사</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-23.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
