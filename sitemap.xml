@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-27.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-27.jpg</image:loc>
+      <image:title>2027년 산재 최고보상기준 하루 27만4,575원…최저는 8만5,600원</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-26.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
