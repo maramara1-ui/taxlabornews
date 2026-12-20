@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-30.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-30.jpg</image:loc>
+      <image:title>상반기분 근로장려금 110만 가구에 5,382억 원…2주 앞당겨 지급</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-29.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
