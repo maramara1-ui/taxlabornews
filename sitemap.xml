@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-50.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-50.jpg</image:loc>
+      <image:title>위험성평가 안 하면 과태료 최대 1,000만 원…내년 50인 이상부터</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-49.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
