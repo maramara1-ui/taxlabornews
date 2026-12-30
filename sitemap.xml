@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-61.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-61.jpg</image:loc>
+      <image:title>프리랜서 원천징수 3.3%→2.2%…1월 1일 지급분부터 28년 만에 인하</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-60.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
