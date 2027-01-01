@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-67.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-67.jpg</image:loc>
+      <image:title>오피스텔 기준시가 0.47%↓·상가 0.81%↓…서울만 2.07%↑, 1월 1일 적용</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-66.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
