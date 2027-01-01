@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://taxlabornews.co.kr/articles/tax-65.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://taxlabornews.co.kr/images/tax-65.jpg</image:loc>
+      <image:title>최저임금 시간당 1만700원 시대…월 223만6,300원, 구직급여·산재급여도 인상</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://taxlabornews.co.kr/articles/tax-64.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
